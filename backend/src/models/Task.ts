@@ -51,7 +51,7 @@ const taskSchema = new Schema<TaskDocument>(
   {
     title: { type: String, required: true },
     description: { type: String, required: true },
-    assignedTo: { type: Types.ObjectId, ref: 'Employee', required: true },
+    assignedTo: { type: Schema.Types.ObjectId, ref: 'Employee', required: true },
     dueDate: { type: Date, required: true },
     status: { type: String, enum: ['todo', 'in-progress', 'blocked', 'done'], default: 'todo' },
     priority: { type: String, enum: ['low', 'medium', 'high'], default: 'medium' },
