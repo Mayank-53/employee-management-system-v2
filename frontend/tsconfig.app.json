@@ -17,7 +17,7 @@
     "baseUrl": ".",
     "paths": {
       "@app/*": ["src/*"],
-      "@shared/*": ["../shared/*"]
+      "@shared/*": ["src/shared/*"]
     },
 
     /* Linting */
@@ -28,5 +28,5 @@
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true
   },
-  "include": ["src", "../shared/**/*"]
+  "include": ["src"]
 }
