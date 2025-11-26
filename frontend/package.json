@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "npm run clean && npm run copy-shared && tsc -b && vite build",
+    "start": "npm run preview",
     "lint": "eslint .",
     "preview": "vite preview",
     "copy-shared": "cpy ../shared/*.ts src/shared",
