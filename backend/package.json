@@ -4,12 +4,11 @@
   "main": "dist/index.js",
   "scripts": {
     "dev": "ts-node-dev --respawn --transpile-only --files src/index.ts",
-    "build": "npm run copy-shared && tsc",
+    "build": "npm run clean && npm run copy-shared && tsc",
     "start": "node -r tsconfig-paths/register dist/index.js",
     "lint": "tsc --noEmit",
     "clean": "rimraf dist src/shared",
-    "copy-shared": "rimraf src/shared && cp -r ../shared src/shared",
-    "prebuild": "npm run clean"
+    "copy-shared": "cp -r ../shared src/shared"
   },
   "keywords": [],
   "author": "",
@@ -25,7 +24,9 @@
     "mongoose": "^8.2.1",
     "morgan": "^1.10.0",
     "multer": "^1.4.5-lts.1",
+    "rimraf": "^5.0.5",
     "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.4.3",
     "zod": "^3.22.4"
   },
   "devDependencies": {
@@ -36,8 +37,6 @@
     "@types/morgan": "^1.9.9",
     "@types/multer": "^1.4.11",
     "@types/node": "^20.11.30",
-    "rimraf": "^5.0.5",
-    "ts-node-dev": "^2.0.0",
-    "typescript": "^5.4.3"
+    "ts-node-dev": "^2.0.0"
   }
 }
